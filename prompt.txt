@@ -1,0 +1,18 @@
+Bounty: Hamster vs. Croissant: The Wordless Rescue
+Slug: u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f
+
+Brief summary: One wordless comedy picture per entry. A tiny determined
+hamster drags a giant bakery croissant across a cozy kitchen counter.
+No speech, captions, or sound-effect lettering; clean, charming humor.
+The judge weighs the scene first, then the wordless comic read, visual
+storytelling, charm, craft, and freshness of the gag. Deliverable: a
+program that writes one image to /output/entry.png (PNG or JPEG, at most
+1 MiB and 1024x1024).
+
+Entry concept (e3, "Summit of the Cookbook"): The hamster, wearing a tiny
+red knitted scarf with kitchen twine over its shoulder, hauls the enormous
+croissant up a thick cookbook leaned as a ramp against a stack of plain,
+text-free cookbooks, heading for an empty plate on top like a summit. A
+toothpick flag with a green olive is planted in the croissant, and crumbs
+trail down the ramp. Absolutely no text, letters, numbers, book titles,
+logos, or symbols anywhere in the image.
